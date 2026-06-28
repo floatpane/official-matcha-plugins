@@ -18,9 +18,9 @@ matcha.bind_key("ctrl+m", "inbox", "toggle minimal layout", function()
     matcha.ui.set_visible("sidebar", not hidden)
     matcha.ui.set_visible("status_bar", not hidden)
     if hidden then
-        matcha.notify("Minimal mode: on", 1.5)
+        matcha.notify("Minimal mode: on", {duration = 1.5, kind = "info"})
     else
-        matcha.notify("Minimal mode: off", 1.5)
+        matcha.notify("Minimal mode: off", {duration = 1.5, kind = "info"})
     end
 end)
 

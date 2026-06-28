@@ -30,7 +30,7 @@ local function enable()
     -- Inject a quote at the bottom of the screen
     matcha.ui.add_component("quote", "  " .. current_quote .. "  ", "bottom_left")
 
-    matcha.notify("Focus mode enabled", 2)
+    matcha.notify("Focus mode enabled", {duration = 2, kind = "info", closable = true})
 end
 
 local function disable()
@@ -42,7 +42,7 @@ local function disable()
     -- Remove the quote component by setting empty content
     matcha.ui.add_component("quote", "", "bottom_left")
 
-    matcha.notify("Focus mode disabled", 2)
+    matcha.notify("Focus mode disabled", {duration = 2, kind = "info", closable = true})
 end
 
 matcha.on("startup", function()

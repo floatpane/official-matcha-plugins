@@ -14,5 +14,5 @@ local greetings = {
 
 matcha.on("startup", function()
     local pick = greetings[math.random(#greetings)]
-    matcha.notify(pick, 3)
+    matcha.notify(pick, {duration = 3, title = "Welcome"})
 end)
